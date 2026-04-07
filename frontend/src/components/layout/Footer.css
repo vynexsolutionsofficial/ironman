@@ -1,0 +1,109 @@
+.main-footer {
+    background: #000;
+    padding: 8rem 0 4rem;
+    border-top: 1px solid rgba(255, 239, 0, 0.05);
+    color: white;
+    margin-top: auto;
+}
+
+.footer-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 4rem;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 6rem;
+    margin-bottom: 6rem;
+}
+
+.footer-info p {
+    color: #444;
+    margin-top: 2rem;
+    max-width: 320px;
+    font-size: 0.85rem;
+    line-height: 1.8;
+    font-weight: 500;
+}
+
+.footer-links h4,
+.footer-contact h4 {
+    font-size: 0.7rem;
+    margin-bottom: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    color: var(--primary);
+    font-weight: 900;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 1.2rem;
+}
+
+.footer-links a {
+    color: #555;
+    text-decoration: none;
+    transition: all 0.4s ease;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.footer-links a:hover {
+    color: var(--primary);
+    letter-spacing: 0.2em;
+}
+
+.footer-contact p {
+    color: #555;
+    margin-bottom: 1rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.social-icons {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 3rem;
+}
+
+.social-icons span {
+    width: 45px;
+    height: 45px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    font-weight: 900;
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.social-icons span:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+    box-shadow: 0 0 20px rgba(255, 239, 0, 0.1);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 3rem;
+    text-align: center;
+    color: #333;
+    font-size: 0.7rem;
+    font-weight: 900;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+}
+@media (max-width: 1024px) {
+    .footer-grid { grid-template-columns: 1fr; gap: 4rem; }
+}

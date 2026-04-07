@@ -1,0 +1,51 @@
+.admin-container {
+    --primary: #FFEF00;
+}
+
+.admin-sidebar {
+    background: #0a0a0a;
+    transition: width 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.NavLink.active {
+    filter: drop-shadow(0 0 10px rgba(255, 239, 0, 0.3));
+}
+
+.admin-sidebar nav a {
+    position: relative;
+    overflow: hidden;
+}
+
+.admin-sidebar nav a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 3px;
+    height: 100%;
+    background: var(--primary);
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+}
+
+.admin-sidebar nav a.active::after {
+    transform: translateX(0);
+}
+
+/* Scrollbar for admin main content */
+.admin-container main::-webkit-scrollbar {
+    width: 6px;
+}
+
+.admin-container main::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.admin-container main::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+
+.admin-container main::-webkit-scrollbar-thumb:hover {
+    background: var(--primary);
+}

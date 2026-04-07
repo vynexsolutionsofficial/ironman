@@ -1,0 +1,105 @@
+.admin-dashboard, .admin-products, .admin-orders {
+    animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.stat-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at top right, rgba(255, 239, 0, 0.05), transparent 70%);
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 8px;
+}
+
+.admin-table th {
+    text-align: left;
+    padding: 1rem;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 0.3em;
+    color: rgba(255, 255, 255, 0.4);
+    text-transform: uppercase;
+}
+
+.admin-table td {
+    background: #0a0a0a;
+    padding: 1.5rem 1rem;
+    font-size: 0.875rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.03);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.admin-table td:first-child {
+    border-left: 1px solid rgba(255, 255, 255, 0.03);
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+}
+
+.admin-table td:last-child {
+    border-right: 1px solid rgba(255, 255, 255, 0.03);
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+.admin-btn-primary {
+    background: var(--primary);
+    color: #000;
+    padding: 0.75rem 1.5rem;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 0.2em;
+    border-radius: 2px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.admin-btn-primary:hover {
+    box-shadow: 0 0 20px rgba(255, 239, 0, 0.3);
+    transform: translateY(-2px);
+}
+
+.admin-btn-secondary {
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 0.2em;
+    border-radius: 2px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.admin-btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.admin-btn-danger {
+    color: #ef4444;
+    background: rgba(239, 68, 68, 0.1);
+    padding: 0.5rem 1rem;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 0.1em;
+    border-radius: 2px;
+    transition: all 0.2s ease;
+}
+
+.admin-btn-danger:hover {
+    background: #ef4444;
+    color: #fff;
+}

@@ -1,0 +1,44 @@
+.product-detail-page {
+    background: radial-gradient(circle at top right, #0a0a0a 0%, #000 100%);
+}
+
+.variant-media {
+    aspect-ratio: 1/1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.loading-screen {
+    font-family: 'Outfit', sans-serif;
+}
+
+/* Custom Table Styles */
+.product-detail-page table {
+    border-collapse: collapse;
+}
+
+.product-detail-page td, 
+.product-detail-page th {
+    transition: all 0.3s ease;
+}
+
+/* Scrollbar for comparison table */
+.overflow-x-auto::-webkit-scrollbar {
+    height: 4px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.overflow-x-auto::-webkit-scrollbar-thumb {
+    background: var(--primary-color);
+}
+
+@media (max-width: 768px) {
+    .product-detail-page h1 {
+        font-size: 3.5rem;
+    }
+}

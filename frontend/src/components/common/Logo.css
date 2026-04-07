@@ -1,0 +1,73 @@
+.iron-text-logo {
+    display: inline-flex;
+    align-items: center;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 900;
+    letter-spacing: 0.15em;
+    user-select: none;
+    transition: all 0.3s ease;
+}
+
+.iron-text-logo.small {
+    font-size: 1.2rem;
+}
+
+.iron-text-logo.medium {
+    font-size: 1.8rem;
+}
+
+.iron-text-logo.large {
+    font-size: 3rem;
+}
+
+.logo-iron {
+    background: linear-gradient(180deg, #8e6d3d 0%, #c5a059 50%, #8e6d3d 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-right: 0.2em;
+    position: relative;
+    filter: drop-shadow(0 0 8px rgba(197, 160, 89, 0.2));
+}
+
+.logo-man {
+    color: #fff;
+    opacity: 0.9;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.light-theme .logo-man {
+    color: #000;
+}
+
+.iron-text-logo:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+/* Add a subtle "bracket" effect with pseudo-elements for uniqueness */
+.iron-text-logo::before,
+.iron-text-logo::after {
+    content: '';
+    display: block;
+    width: 2px;
+    height: 1.5em;
+    background: var(--primary);
+    opacity: 0.3;
+    transition: all 0.4s ease;
+}
+
+.iron-text-logo::before {
+    margin-right: 1.5rem;
+    border-left: 2px solid var(--primary);
+}
+
+.iron-text-logo::after {
+    margin-left: 1.5rem;
+    border-right: 2px solid var(--primary);
+}
+
+.iron-text-logo:hover::before,
+.iron-text-logo:hover::after {
+    opacity: 1;
+    box-shadow: 0 0 15px var(--primary);
+}
